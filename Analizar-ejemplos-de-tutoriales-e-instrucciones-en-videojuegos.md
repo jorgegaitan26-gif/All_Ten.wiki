@@ -1,0 +1,2 @@
+[Analizar ejemplos de tutoriales e instrucciones en videojueg.docx](https://github.com/user-attachments/files/31392355/Analizar.ejemplos.de.tutoriales.e.instrucciones.en.videojueg.docx)
+Sprint 1 - Investigación UX/UI tarea analizar ejemplos de tutoriales e instrucciones en videojuegos relacionados, donde se integraron distintos aspectos recolectados para el aporte de la parte investigativa y del porque del concepto visual y de codigo escogido de nuestro propio proyecto all ten. 
