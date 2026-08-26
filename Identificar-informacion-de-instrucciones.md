@@ -1,0 +1,2 @@
+[Identificar informacion de instrucciones.docx](https://github.com/user-attachments/files/31448017/Identificar.informacion.de.instrucciones.docx)
+Recopilación de información para la aplicación de buenas prácticas y conceptos relacionados con el diseño de la pantalla de instrucciones.
