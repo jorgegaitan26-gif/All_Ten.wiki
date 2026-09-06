@@ -1,0 +1,3 @@
+[Definir entidades y responsabilidades del dominio.docx](https://github.com/user-attachments/files/31872506/Definir.entidades.y.responsabilidades.del.dominio.docx)
+Este documento presenta la definición de las principales entidades que conforman el dominio del proyecto All Ten, junto con las responsabilidades asociadas a cada una. Su propósito es establecer una base clara para comprender la estructura y el comportamiento del sistema desde la perspectiva del dominio del problema.
+Esta definición sirve como referencia para las siguientes etapas del desarrollo, especialmente para el diseño del modelo de clases y la implementación de la solución.
