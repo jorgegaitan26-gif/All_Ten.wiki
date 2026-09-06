@@ -1,0 +1,2 @@
+<img width="426" height="768" alt="sprint2 Tarea" src="https://github.com/user-attachments/assets/fea0695e-2cb8-4d6b-843d-eca278907e67" />
+Se verificó la estructura de paquetes del proyecto, organizada en model, view y controller, con el objetivo de mantener separadas las responsabilidades del modelo, las vistas y los controladores.
