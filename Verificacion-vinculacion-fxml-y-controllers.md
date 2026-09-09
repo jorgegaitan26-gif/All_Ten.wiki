@@ -1,0 +1,2 @@
+[Verificacion vinculacion fxml y controllers.docx](https://github.com/user-attachments/files/31990654/Verificacion.vinculacion.fxml.y.controllers.docx)
+Documento de evidencia de la verificación de la correcta vinculación entre las vistas FXML y sus respectivos Controllers. Se comprobó la correspondencia de los atributos fx:id, los métodos @FXML, los eventos onAction y la declaración de los Controllers en las vistas del proyecto.
