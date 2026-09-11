@@ -1,0 +1,2 @@
+Documento de pruebas de integración con estructura formal (9 casos, PI-01 a PI-09) que verifica la comunicación entre las Vistas (MainMenuView.fxml, InstruccionesView.fxml) y sus Controllers correspondientes. Incluye revisión previa del código fuente, ejecución manual de cada caso, y hallazgos: 7 casos aprobados sin problemas, 1 fallo menor detectado y corregido.
+[Validacion Vista y Controladores.docx](https://github.com/user-attachments/files/32087216/Validacion.Vista.y.Controladores.docx)
