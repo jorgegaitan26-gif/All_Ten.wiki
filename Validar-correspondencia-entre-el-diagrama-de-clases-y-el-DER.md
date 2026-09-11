@@ -1,0 +1,2 @@
+[Validar correspondencia entre el diagrama de clases y el DER.docx](https://github.com/user-attachments/files/32087957/Validar.correspondencia.entre.el.diagrama.de.clases.y.el.DER.docx)
+Se revisó la correspondencia entre las entidades, atributos y relaciones representadas en el diagrama de clases y el Diagrama Entidad-Relación (DER), verificando que la estructura del sistema fuera coherente con el modelo de datos. Se identificaron las diferencias encontradas para su posterior revisión.
