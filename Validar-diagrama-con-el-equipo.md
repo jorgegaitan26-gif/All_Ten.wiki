@@ -1,0 +1,2 @@
+[Validar diagrama con el equipo.docx](https://github.com/user-attachments/files/32088184/Validar.diagrama.con.el.equipo.docx)
+Se realizó una revisión conjunta del diagrama de clases para verificar la coherencia de sus entidades, atributos y relaciones, identificando posibles ajustes antes de continuar con el desarrollo del sistema.
