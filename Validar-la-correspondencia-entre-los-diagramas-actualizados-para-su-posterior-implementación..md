@@ -1,0 +1,1 @@
+[Validar la correspondencia entre los diagramas actualizados para su posterior implementación.docx](https://github.com/user-attachments/files/32659842/Validar.la.correspondencia.entre.los.diagramas.actualizados.para.su.posterior.implementacion.docx)
