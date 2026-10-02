@@ -1,0 +1,1 @@
+[Determinar si se requieren nuevas clases en el diagrama de clases y hacer los cambios.docx](https://github.com/user-attachments/files/32943439/Determinar.si.se.requieren.nuevas.clases.en.el.diagrama.de.clases.y.hacer.los.cambios.docx)
