@@ -1,0 +1,1 @@
+[validación de correspondencia del diagrama con los nuevos requerimientos.docx](https://github.com/user-attachments/files/33138728/validacion.de.correspondencia.del.diagrama.con.los.nuevos.requerimientos.docx)
