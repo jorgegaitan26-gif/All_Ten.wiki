@@ -1,0 +1,1 @@
+https://poligran-my.sharepoint.com/:w:/r/personal/jelgaitan_poligran_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BB729356B-8CED-43A1-9CA6-C6E08FD098C8%7D&file=Consolidar.los.cambios.de.atributos.para.su.posterior.actual%201.docx&action=default&mobileredirect=true
